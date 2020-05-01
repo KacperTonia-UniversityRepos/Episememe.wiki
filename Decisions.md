@@ -25,3 +25,13 @@ root-dir/
 - Length of the identifier: 8. It should be a good starting point. 8 Base32 characters give roughly 10<sup>12</sup> combinations, which necessitates a use of `long` data type.
 - *Why Base32 instead of Base64?* Base64 would be an issue on Windows which is case-insensitive when it comes to filenames.
 
+# Retrieving files from the API
+# Problem
+The problem is you can't just insert an `<img src='http://api/files/file-id'/>` in your webpage when the API requires an Authorization header in your request. Although adding such a header to a *fetch* or *axios* API call is easy, `<img>`s or `<video>`s will not use custom headers.
+
+# Solutions
+1. Pass an authorization token not in the header, but rather in a cookie - *maybe in the future*
+2. Load a file asynchronously, in JS, and then embed it in `src` attribute, using Base64 encoding - *poor performance*
+3. Obtain a *browse token* in JS, then attach it to a URL, like this: `http://api/files/file-id&tkn=BROWSETOKEN`.
+  - The `/files` endpoint would have to accept requests without an Authorization header, and verify if the browse token is valid.
+  - What about performance? If the API needs to connect to a database in order to verify the token, every time a file is requested, this could lead to performance issues.
