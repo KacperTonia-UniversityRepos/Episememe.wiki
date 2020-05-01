@@ -33,5 +33,5 @@ The problem is you can't just insert an `<img src='http://api/files/file-id'/>` 
 1. Pass an authorization token not in the header, but rather in a cookie - *maybe in the future*
 2. Load a file asynchronously, in JS, and then embed it in `src` attribute, using Base64 encoding - *poor performance*
 3. Obtain a *browse token* in JS, then attach it to a URL, like this: `http://api/files/file-id&tkn=BROWSETOKEN`.
-  - The `/files` endpoint would have to accept requests without an Authorization header, and verify if the browse token is valid.
-  - What about performance? If the API needs to connect to a database in order to verify the token, every time a file is requested, this could lead to performance issues.
+    - The `/files` endpoint would have to accept requests without an Authorization header, and verify if the browse token is valid.
+    - What about performance? If the API needs to connect to a database in order to verify the token, every time a file is requested, this could lead to performance issues.
