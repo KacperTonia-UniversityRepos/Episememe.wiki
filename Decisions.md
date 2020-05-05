@@ -32,6 +32,7 @@ The problem is you can't just insert an `<img src='http://api/files/file-id'/>` 
 # Solutions
 1. Pass an authorization token not in the header, but rather in a cookie - *maybe in the future*
 2. Load a file asynchronously, in JS, and then embed it in `src` attribute, using Base64 encoding - *poor performance*
-3. Obtain a *browse token* in JS, then attach it to a URL, like this: `http://api/files/file-id&tkn=BROWSETOKEN`.
+3. **Chosen solution:** obtain a *browse token* asynchronously, then attach it to a URL, like this: `http://api/files/file-id&token=BROWSETOKEN`.
     - The `/files` endpoint would have to accept requests without an Authorization header, and verify if the browse token is valid.
-    - What about performance? If the API needs to connect to a database in order to verify the token, every time a file is requested, this could lead to performance issues.
+    - ~~What about performance? If the API needs to connect to a database in order to verify the token, every time a file is requested, this could lead to performance issues.~~ Little performance overhead has been seen.
+    - A *POST* method has been chosen - *HTTP GET* should not modify system's state, while our application saves a newly issued token to database, and removes expired tokens.
