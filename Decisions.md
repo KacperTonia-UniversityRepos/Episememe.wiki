@@ -36,3 +36,28 @@ The problem is you can't just insert an `<img src='http://api/files/file-id'/>` 
     - The `/files` endpoint would have to accept requests without an Authorization header, and verify if the browse token is valid.
     - ~~What about performance? If the API needs to connect to a database in order to verify the token, every time a file is requested, this could lead to performance issues.~~ Little performance overhead has been seen.
     - A *POST* method has been chosen - *HTTP GET* should not modify system's state, while our application saves a newly issued token to database, and removes expired tokens.
+
+# Tag graph
+Usage: inject a `IGraph<Tag>` instance via constructor. `TagGraph`, the class that implements the interface, is responsible for 2 things: providing `IVertex<Tag>` instances and saving changes to database.
+
+## Usage
+```
+IGraph<Tag> graph = ...;
+
+graph.Add(new Tag {Name = "A", ...});
+graph.SaveChanges();              // Among other things, it assigns IDs to all new tags
+
+graph["A"].AddChild(graph["B"]);  // Requires tag IDs to update tag edges
+graph.CommitAllChanges();         // Changes are now safely stored in a database
+```
+
+## `IVertex<Tag>`
+It represents a single vertex in the tag graph. While basically being a wrapper on the `Tag` entity, it allows adding and deleting connections between vertices, via `AddParent()`, `AddChild()`, `DeleteParent()` and `DeleteChild()`.
+
+## Saving changes
+The graph interface provides 2 important methods: `SaveChanges()` which internally calls EF Core's `SaveChanges()` method, and `CommitAllChanges()` which finalizes an open transaction.
+
+## Key points
+- `IGraph` and `IVertex` can automatically open a transaction when adding nodes (`Tag`) or vertices (`TagConnection`)
+- Do not save or commit during read-only operations
+
