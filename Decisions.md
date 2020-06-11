@@ -60,4 +60,5 @@ The graph interface provides 2 important methods: `SaveChanges()` which internal
 ## Key points
 - `IGraph` and `IVertex` can automatically open a transaction when adding nodes (`Tag`) or vertices (`TagConnection`)
 - Do not save or commit during read-only operations
+- Do not use **successors** and **children** or **ancestors** and **parents** interchangeably. Children and parents of some tag are directly connected to it.
 
