@@ -26,9 +26,9 @@
 
 ## Wyszukiwanie mediów
 1. Panel wyszukiwania na stronie głównej
-    - Tagi typu "Include": wynik wyszukiwania musi pasować do każdego tagu tego typu
-    - Tagi typu "Exclude": wynik wyszukiwania nie może pasować do żadnego tagu tego typu
-    - Przedział czasowy, do którego musi należej wynik wyszukiwania
+    - Tagi typu "Include": wynik wyszukiwania musi pasować do każdego tagu (lub jego potomka) tego typu
+    - Tagi typu "Exclude": wynik wyszukiwania nie może pasować do żadnego tagu (oraz jego potomka) tego typu
+    - Przedział czasowy, do którego musi należeć wynik wyszukiwania
 2. Prywatne media: widoczne tylko dla użytkownika, który przesłał plik
 
 ## Upload plików
@@ -44,8 +44,14 @@
 1. Edycja tagów istniejącego pliku
 2. Popup otwierany podczas przeglądania galerii plików
 
+## Rewizja związków pomiędzy tagami
+1. Popup otwierany z poziomu paska nawigacyjnego
+2. Możliwość zmiany nazwy edytowanego tagu
+3. Możliwość zmiany dzieci bądź rodziców edytowanego tagu
+4. Wyświetlanie potomków oraz przodków edytowanego tagu
+
 ## Statystyki
-1. Na stronie głównej: wykres ilości plików dodanych do systemu od czasu
+1. Na stronie głównej: wykres ilości plików dodanych do systemu w zależności od czasu
 
 ## Inne
 1. Częściowa responsywność
