@@ -20,7 +20,7 @@
 
 ## Dodawanie mediów
 
-[[images/upload-page.png]]
+[[images/upload-page.PNG]]
 
 1. Należy wybrać plik z dysku - odblokowuje to resztę pól.
 2. W polu Tags można dodać tagi najlepiej opisujące wybrane medium. Można dodawać tagi, które nie występują na liście sugestii - zostaną one dodane do bazy przy dodaniu medium.
@@ -29,14 +29,14 @@
 
 ## Rewizja mediów
 
-[[images/media-revision.png]]
+[[images/media-revision.PNG]]
 
 1. W polu Media Tags można dodać lub usunąć tagi opisujące dane medium.
 2. Przycisk Reset Tags przywraca listę tagów do formy przed wprowadzeniem niezapisanych zmian.
 
 ## Edycja tagów
 
-[[images/tag-relationships-before-tag-selection.png]]
+[[images/tag-relationships-before-tag-selection.PNG]]
 
 1. W polu Selected Tag można wybrać tag do edycji.
 2. W polu New Name można wybrać nową nazwę dla tagu.
