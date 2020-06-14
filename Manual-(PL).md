@@ -17,3 +17,30 @@
 4. Przycisk umożliwiający włączenie/wyłączenie automatycznego zapętlania filmów.
 5. Przycisk służący do wyciszania filmów.
 6. Przycisk otwierający popup do rewizji medium.
+
+## Dodawanie mediów
+
+[[images/upload-page.png]]
+
+1. Należy wybrać plik z dysku - odblokowuje to resztę pól.
+2. W polu Tags można dodać tagi najlepiej opisujące wybrane medium. Można dodawać tagi, które nie występują na liście sugestii - zostaną one dodane do bazy przy dodaniu medium.
+3. W polu properties można oznaczyć medium jako prywatne - będzie wtedy wyświetlane tylko dla użytkownika, który je dodał.
+4. W polu Actions znajduje się przycisk Deduce Tags - pozwala na dodanie tagów na podstawie nazwy pliku.
+
+## Rewizja mediów
+
+[[images/media-revision.png]]
+
+1. W polu Media Tags można dodać lub usunąć tagi opisujące dane medium.
+2. Przycisk Reset Tags przywraca listę tagów do formy przed wprowadzeniem niezapisanych zmian.
+
+## Edycja tagów
+
+[[images/tag-relationships-before-tag-selection.png]]
+
+1. W polu Selected Tag można wybrać tag do edycji.
+2. W polu New Name można wybrać nową nazwę dla tagu.
+3. W polu Description można edytować opis tagu.
+4. W polach All Successors i All Ancestors wyświetlają się odpowiednio wszyscy potomkowie i przodkowie tagu. Z poziomu edytowanego tagu nie można bezpośrednio wpływać na nich (można pośrednio poprzez zmiany rodziców oraz dzieci tagu).
+5. W polach Children i Parents wyświetlają się odpowiednio dzieci i rodzice tagu. Można ich dodawać oraz usuwać.
+6. Przycisk Reset przywraca edytowany tag do formy przed wprowadzeniem niezapisanych zmian.
