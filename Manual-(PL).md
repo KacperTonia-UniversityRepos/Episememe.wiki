@@ -9,7 +9,7 @@
 
 ## Podstrona ze znalezionym medium
 
-[[images/media-browse-marked.png]]
+[[images/media-browse-with-shown-media-options-marked.png]]
 
 1. Przycisk wysuwający pasek boczny z listą tagów oraz historią rewizji medium.
 2. Przycisk menu opcji.
