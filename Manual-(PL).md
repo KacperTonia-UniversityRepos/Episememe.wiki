@@ -1,3 +1,8 @@
+# Wymagania
+- .NET Core 3.1 Runtime ([Ubuntu](https://docs.microsoft.com/en-us/dotnet/core/install/linux-ubuntu))
+- [npm](https://www.npmjs.com/get-npm)
+
+# Interfejs użytkownika
 ## Strona główna
 
 [[images/main-page-marked.png]]
