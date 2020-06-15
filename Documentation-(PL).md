@@ -31,10 +31,6 @@
     - Przedział czasowy, do którego musi należeć wynik wyszukiwania
 2. Prywatne media: widoczne tylko dla użytkownika, który przesłał plik
 
-## Edycja zależności między tagami
-1. Popup "Tag Relationships"
-2. Możliwość zmiany nazwy, opisu tagu, a także jego "rodziców" i "dzieci"
-
 ## Upload plików
 1. Dedykowana podstrona
 2. Możliwość podania listy tagów przy uploadzie pliku
